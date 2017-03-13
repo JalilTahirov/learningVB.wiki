@@ -5,5 +5,11 @@
       1. Data types that does not exist
       2. Reffering to variables that don't exist
       3. Subroutins and fuctions that don't exist
- 2. Runtime errors   
+ 2. Runtime errors 
+
+## Common runtime errors
+
+## Handling exceptions with Try...Catch       
+
+  
   
