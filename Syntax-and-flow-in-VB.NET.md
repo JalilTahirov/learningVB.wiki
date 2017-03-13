@@ -80,8 +80,24 @@
 
 ## Using the Select...Case statement
 
-## Repeating code blocks with loops
-          
+## Repeating code blocks with loops      
+
+## Reusing values with constants  
+   
+## Creating reusable code with Sub and Function procedures          
+
+* Methods in java called Procedures in VB
+
+* 2 different kinds of procedures:                 
+1. Subroutines   -  reusable code block that does not return a value  
+2. Functions     -  reusable code that does return a value      
+
+## Building a simple calculator application                         
+
+     
+
+   
+      
     
 
 
