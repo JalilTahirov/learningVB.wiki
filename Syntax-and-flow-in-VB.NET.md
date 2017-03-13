@@ -7,12 +7,15 @@
 ### Simple Assignment Operator
 * The =  operator assigns a value to a variable         
    `FirstName` = "David"
-   `Age = 39`            
-### Complex Assignment Operators       
+   `Age = 39`        
+      
+### Complex Assignment Operators     
+    
 `FullName = "David"`       
 `FullName+=" Jones"`        
 
-### No Increment Operator         
+### No Increment Operator      
+       
 * C-style languages support ++ operator    
 * Visual Basic does not support this operator     
 `x++`         "Compiler error!!"       
@@ -59,7 +62,22 @@
 ### Comparing Object Types
 * Use TypeOf and Is... to compare object types      
 
-### Logical Operators            
+### Logical Operators     
+
+
+* The Not operator reverses logic    
+`If x Not = 5 Then ....`
+* Use And , Or to combine logical expressions           
+`If x = 1 And y = 2 Then   ...`    
+* And and Or operators don't do what we call short circuiting.       
+* Use AndElse, OrElse operators to short-circuit compound logical expressions        
+
+# Evaluating conditions code with If, Then, and Else         
+          
+    
+
+
+         
           
 
 
