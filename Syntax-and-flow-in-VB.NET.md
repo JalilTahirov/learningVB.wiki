@@ -36,7 +36,21 @@
 *   <   Less Than  `If x < y Then`    
 *   >   Greater Than    `If x > y Then`    
 *   <=  Less than equal  `If x<= y Then`      
-*   >=    Greater than or equal  `If x>=y Then`  
+*   >=    Greater than or equal  `If x>=y Then`     
+
+### Comparing Strings     
+
+* Use numeric comparison operators for simple string comparison     
+`If "Xyz" = "Xyz" Then`  True       
+`If "Xyz" = "XYZ" Then`  False (case sensitive)     
+`If "73" < "9" Then`     True (alpha comparison: 7 is less than 9)      
+`If "abc"<"abcd" Then`   True (substring rule)          
+
+
+  
+
+ 
+ 
 
 
  
