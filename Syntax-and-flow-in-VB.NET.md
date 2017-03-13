@@ -72,7 +72,15 @@
 * And and Or operators don't do what we call short circuiting.       
 * Use AndElse, OrElse operators to short-circuit compound logical expressions        
 
-# Evaluating conditions code with If, Then, and Else         
+***
+
+## Evaluating conditions code with If, Then, and Else        
+
+`If evalNumbers Then`     
+
+## Using the Select...Case statement
+
+## Repeating code blocks with loops
           
     
 
