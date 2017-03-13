@@ -17,7 +17,10 @@
 * Visual Basic does not support this operator     
 `x++`         "Compiler error!!"       
 * Instead, use    
-`x += 1`      
+`x += 1`       
+### More Assignment Operators      
+* * When working with numbers, combine = with any mathematical operator   
+** +=Addition 
 
     
     
