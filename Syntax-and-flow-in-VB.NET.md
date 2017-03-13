@@ -17,10 +17,31 @@
 * Visual Basic does not support this operator     
 `x++`         "Compiler error!!"       
 * Instead, use    
-`x += 1`       
-### More Assignment Operators      
-* * When working with numbers, combine = with any mathematical operator   
-** +=Addition 
+`x += 1`      
+             
+### More Assignment Operators    
+          
+**When working with numbers, combine = with any mathematical operator**  
+        
+* += Addition         
+* -= Subtraction    
+* *= multiplication    
+* /= division    
+* \=Integer Division     
+
+### Numeric Comparison Operators       
+
+*   =   Equality   `If x = y Then`
+*   <>  Inequality `If x <> y Then`      
+*   <   Less Than  `If x < y Then`    
+*   >   Greater Than    `If x > y Then`    
+*   <=  Less than equal  `If x<= y Then`      
+*   >=    Greater than or equal  `If x>=y Then`  
+
+
+ 
+
+
 
     
     
