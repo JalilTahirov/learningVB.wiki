@@ -5,9 +5,13 @@
 *  Modulus x=23 Mod 2    1
 
 ###Simple Assignment Operator
-* The =  operator assigns a value to a variable
+* The =  operator assigns a value to a variable         
    `FirstName` = "David"
    `Age = 39`
+###Complex Assignment Operators       
+`FullName = "David"`       
+`FullName+=" Jones"`        
+
 
 
 
