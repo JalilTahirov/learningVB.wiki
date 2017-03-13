@@ -7,12 +7,12 @@
 ###Simple Assignment Operator
 * The =  operator assigns a value to a variable         
    `FirstName` = "David"
-   `Age = 39`         
+   `Age = 39`            
 ###Complex Assignment Operators       
 `FullName = "David"`       
-`FullName+=" Jones"`
+`FullName+=" Jones"`        
 
-###No Increment Operator    
+###No Increment Operator         
 *C-style languages support ++ operator    
 *Visual Basic does not support this operator     
 `x++`         "Compiler error!!"       
